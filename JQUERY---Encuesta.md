@@ -41,7 +41,7 @@ colocar:      /Sites/coco/Style Library/xxxx/encuestaVideos/videos.txt
 	`$(".ms-formtable>tbody>tr:nth-child(49) td").prepend("<h2><b>Atlántico Ceempar</b></h2><br>");`
 	
 	`$(".ms-formtable>tbody>tr:nth-child(55) td").prepend("<iframe width="854" height="480" src="https://www.youtube.com/embed/3V8V6zHGNbc" frameborder="0" gesture="media" allow="encrypted-media" allowfullscreen></iframe><br>");`
-	`$(".ms-formtable>tbody>tr:nth-child(55) td").prepend("<h2><b>Alto Magdalena Medio Semillero juvenil para la paz y la convivencia</b></h2><br>");`
+	`$(".ms-formtable>tbody>tr:nth-child(55) td").prepend("<h2><b>Alto Magdalena Medio Semillero juvenil para la paz y `la convivencia</b></h2><br>");`
 `});`
 `</script>`
 
