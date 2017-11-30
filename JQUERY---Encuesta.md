@@ -1,3 +1,9 @@
+En la página ---> Editar Página --- Agregar Elemento Web --- Medios y Contenido --- Editor de contenido ---> Editar
+en "Para crear un vínculo a un archivo de texto, escriba una dirección URL."
+colocar:      /Sites/coco/Style Library/xxxx/encuestaVideos/videos.txt
+
+
+
 `<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>`
 
 `<script>`
@@ -38,3 +44,4 @@
 	`$(".ms-formtable>tbody>tr:nth-child(55) td").prepend("<h2><b>Alto Magdalena Medio Semillero juvenil para la paz y la convivencia</b></h2><br>");`
 `});`
 `</script>`
+
